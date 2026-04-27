@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "valgrind-3.24.0.tar.bz2",
+      "gost12": "6a78511c762c528a069341737f4e05847f70bf5dad986185deff3d1b57132946",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "valgrind-3.24.0.tar.bz2",
+      "remote_url": "http://sourceware.org/pub/valgrind/valgrind-3.24.0.tar.bz2",
+      "sha256": "71aee202bdef1ae73898ccf7e9c315134fa7db6c246063afc503aef702ec03bd",
+      "size": 16632387,
+      "token": "http://sourceware.org/pub/valgrind/valgrind-3.24.0.tar.bz2",
+      "wanted": "valgrind-3.24.0.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "valgrind",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.24.0-1",
+    "name": "valgrind",
+    "release": "1",
+    "version": "3.24.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "valgrind.spec",
+    "gost12": "737b8d8229bf1cf521742d82397e47c5262c3ad1c00e03e824ea43df2c03ba14",
+    "preprocessed_sha256": "e5c32adbce4a6daff6796e896fb76986bb0fb04275c85a97d0d7f3d425e07638",
+    "sha256": "443b9ded76fb68ee9f1afab5af362d28a04e0a0de03b42b7b776d0a68627a382"
+  }
+}

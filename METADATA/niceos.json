@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:valgrind:valgrind:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "pkg-config",
+      "sed"
+    ],
+    "Provides": [
+      "valgrind-devel = 3.24.0-1",
+      "valgrind-openmpi = 3.24.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/valgrind@3.24.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f3565d9a7caab1841721db4b7ffee0d483bbaf4405a0287f1d79d6cd941cb4cc",
+  "metadata_format": 2,
+  "package_dir": "valgrind",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/valgrind.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "valgrind-3.24.0.tar.bz2",
+        "gost12": "6a78511c762c528a069341737f4e05847f70bf5dad986185deff3d1b57132946",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "valgrind-3.24.0.tar.bz2",
+        "remote_url": "http://sourceware.org/pub/valgrind/valgrind-3.24.0.tar.bz2",
+        "sha256": "71aee202bdef1ae73898ccf7e9c315134fa7db6c246063afc503aef702ec03bd",
+        "size": 16632387,
+        "token": "http://sourceware.org/pub/valgrind/valgrind-3.24.0.tar.bz2",
+        "wanted": "valgrind-3.24.0.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.24.0-1",
+    "gost12": "737b8d8229bf1cf521742d82397e47c5262c3ad1c00e03e824ea43df2c03ba14",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "valgrind",
+    "preprocessed_sha256": "e5c32adbce4a6daff6796e896fb76986bb0fb04275c85a97d0d7f3d425e07638",
+    "release": "1",
+    "sha256": "443b9ded76fb68ee9f1afab5af362d28a04e0a0de03b42b7b776d0a68627a382",
+    "summary": "A tool for detecting errors in programs",
+    "url": "http://valgrind.org",
+    "version": "3.24.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "sourceware.org",
+      "valgrind.org"
+    ]
+  }
+}

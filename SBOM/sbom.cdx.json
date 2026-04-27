@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://valgrind.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "valgrind",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "valgrind"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.24.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "443b9ded76fb68ee9f1afab5af362d28a04e0a0de03b42b7b776d0a68627a382"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f3565d9a7caab1841721db4b7ffee0d483bbaf4405a0287f1d79d6cd941cb4cc"
+        }
+      ],
+      "purl": "pkg:rpm/valgrind@3.24.0-1",
+      "type": "library",
+      "version": "3.24.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "71aee202bdef1ae73898ccf7e9c315134fa7db6c246063afc503aef702ec03bd"
+        }
+      ],
+      "name": "valgrind-3.24.0.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://sourceware.org/pub/valgrind/valgrind-3.24.0.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "valgrind-3.24.0.tar.bz2"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://valgrind.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "valgrind",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "valgrind"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.24.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "443b9ded76fb68ee9f1afab5af362d28a04e0a0de03b42b7b776d0a68627a382"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f3565d9a7caab1841721db4b7ffee0d483bbaf4405a0287f1d79d6cd941cb4cc"
+        }
+      ],
+      "purl": "pkg:rpm/valgrind@3.24.0-1",
+      "type": "library",
+      "version": "3.24.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
